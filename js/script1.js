@@ -13,11 +13,10 @@ do {
         alert('One or both entries are invalid.');
     }
     
-    again = prompt('Run application again? (y or n)', 'y');
+    do again = prompt('Run application again? (y or n)', 'y')
+    while (!(again === "y" || again === "n")) 
 
-    while (!(again === "y" || again === "n")) {
-        again = prompt('Run application again? (y or n)', 'y');
-    }
+
     //alternative solution
     // while (true) {
     //     if (again == "y" || again === "n") {break}
